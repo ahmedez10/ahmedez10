@@ -1,3 +1,18 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" width="384" height="200" viewBox="0 0 192 100"
+     shape-rendering="crispEdges">
+<style>
+image{image-rendering:pixelated;image-rendering:crisp-edges;image-rendering:pixelated}
+.a{animation-timing-function:step-end;animation-iteration-count:infinite}
+@keyframes k0{0.0000%{transform:translate(-192px,0px)}1.3889%{transform:translate(-384px,0px)} /* ... */}
+.l0{animation-name:k0;animation-duration:5040ms;transform:translate(-192px,0px)}
+</style>
+<defs><clipPath id="c0"><rect x="0" y="0" width="192" height="100"/></clipPath></defs>
+<g clip-path="url(#c0)">
+  <image class="a l0" width="1536" height="1000" href="data:image/png;base64,..."/>
+</g>
+</svg>
+
 <div align="center">
   <img src="https://media1.tenor.com/m/WuvwZsl9EnMAAAAC/user7122.gif" width="250" alt="Coding GIF" />
  
