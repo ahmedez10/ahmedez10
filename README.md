@@ -1,98 +1,85 @@
 
 <div align="center">
 
-```text
-╔══════════════════════════════════════════════════════╗
-║                                                      ║
-║       ▄▄▄▄▄▄▄        ▄▄▄▄▄▄▄                         ║
-║      █       █      █       █                        ║
-║      █  ▄▄▄  █      █  ▄▄▄  █                        ║
-║      █ █   █ █      █ █   █ █                        ║
-║      █ ▀▀▀▀▀ █      █ ▀▀▀▀▀ █                        ║
-║      ▀▀▀▀▀▀▀▀▀      ▀▀▀▀▀▀▀▀▀                        ║
-║                                                      ║
-║            WELCOME TO MY TERMINAL                    ║
-║                                                      ║
-║                 AHMED EZZAT                          ║
-║             AI / MACHINE LEARNING                    ║
-║                                                      ║
-╚══════════════════════════════════════════════════════╝
-```
+<table>
+<tr>
+<td width="50%" align="center" valign="middle">
 
-# `> AHMED_EZZAT.exe`
+<img src="./assets/lofi-boy.gif" width="100%" alt="Retro Lo-Fi Pixel Art Boy"/>
 
-### AI & Machine Learning Engineer
+</td>
+<td width="50%" valign="middle">
 
-`[ SYSTEM STATUS: ONLINE ]` ` [ LOCATION: EGYPT ]`
+<h2>ahmed@github</h2>
 
-[![GitHub](https://img.shields.io/badge/GitHub-3B2923?style=flat-square&logo=github&logoColor=F4D6A0)](https://github.com/ahmedez10)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-A66A42?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ahmed-ezzat-5b2643323/)
-[![Kaggle](https://img.shields.io/badge/Kaggle-C78B45?style=flat-square&logo=kaggle&logoColor=white)](https://www.kaggle.com/ahmedezzat70)
+<code>AI & Machine Learning Engineer</code>
 
 ---
 
-## `01 // ABOUT_ME`
+### about
 
-```bash
-$ whoami
+**Name** Ahmed Ezzat
 
-Ahmed Ezzat
-AI & Machine Learning Engineer
+**Role** AI / ML Engineer
 
-$ cat interests.txt
+**Location** Egypt
 
-> Artificial Intelligence
-> Machine Learning & Deep Learning
-> Generative AI & LLMs
-> Natural Language Processing
-> Building intelligent applications
-```
+**Focus** Generative AI, Deep Learning
 
-## `02 // TECH_STACK`
-
-**LANGUAGES**
-
-![Python](https://img.shields.io/badge/Python-B77935?style=flat-square&logo=python&logoColor=white)
-![C++](https://img.shields.io/badge/C++-8B6245?style=flat-square&logo=cplusplus&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-A66A42?style=flat-square&logo=mysql&logoColor=white)
-
-**AI / MACHINE LEARNING**
-
-![PyTorch](https://img.shields.io/badge/PyTorch-C76D38?style=flat-square&logo=pytorch&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-B77935?style=flat-square&logo=tensorflow&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-80604B?style=flat-square&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-96724D?style=flat-square&logo=numpy&logoColor=white)
-
-**TOOLS**
-
-![Git](https://img.shields.io/badge/Git-9B5735?style=flat-square&logo=git&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-8B7355?style=flat-square&logo=linux&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-567C86?style=flat-square&logo=visualstudiocode&logoColor=white)
+**Currently** Building intelligent systems
 
 ---
 
-## `03 // FEATURED_PROJECTS`
+### tech stack
 
-| PROJECT | DESCRIPTION |
-|---|---|
-| [IspeakMasri](https://github.com/ahmedez10/Arabic-Text-to-Speech-TTS-) | Egyptian Arabic Text-to-Speech |
-| [Fraud Detection](https://github.com/ahmedez10/Fraud-Detection-Project) | Machine Learning Fraud Detection |
-| Diabetes ML | Diabetes Prediction using ML |
+**Languages**
+
+Python · C++ · SQL
+
+**AI / ML**
+
+PyTorch · TensorFlow · NLP
+
+**Tools**
+
+Git · Linux · VS Code
 
 ---
 
-## `04 // CURRENT_MISSION`
+### projects
 
-```text
-[████████████████░░░░] 80%
+**IspeakMasri**
 
-> Exploring Generative AI
-> Learning Deep Learning architectures
-> Studying NLP and LLMs
-> Building real-world AI projects
-```
+Egyptian Arabic TTS with Chatterbox
 
-## `05 // GITHUB_STATS`
+**Fraud Detection**
+
+Machine Learning Classification
+
+**Diabetes ML**
+
+Healthcare Data Analysis
+
+---
+
+### goals
+
+- Master Generative AI
+- Build LLM applications
+- Explore Deep Learning
+- Contribute to Open Source
+
+---
+
+<code>ahmed@github:~$</code> ▌
+
+</td>
+</tr>
+</table>
+
+</div>
+
+---
 
 <div align="center">
 
@@ -101,23 +88,9 @@ $ cat interests.txt
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ahmedez10&layout=compact&hide_border=true&bg_color=28201B&title_color=E9A15B&text_color=E8D5BD)
 
 </div>
+`
 
----
 
-<div align="center">
-
-```text
-  ___  _   _  ___  ___ ___
- / _ \| | | |/ __|/ __/ __|
-| (_) | |_| | (__| (__\__ \
- \___/ \__,_|\___|\___|___/
-
-"Think. Build. Experiment. Repeat."
-
-[ END OF TRANSMISSION ]
-```
-
-**Thanks for visiting my terminal!**
 
 </div>
 
