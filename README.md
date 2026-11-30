@@ -88,11 +88,7 @@ Healthcare Data Analysis
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ahmedez10&layout=compact&hide_border=true&bg_color=28201B&title_color=E9A15B&text_color=E8D5BD)
 
 </div>
-`
 
-
-
-</div>
 
 
 <div align="center">
