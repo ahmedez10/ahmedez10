@@ -1,5 +1,6 @@
 
 
+
 <div align="center">
 
 <table border="0" cellpadding="0" cellspacing="0" width="100%">
@@ -78,19 +79,6 @@
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ahmedez10&layout=compact&hide_border=true&bg_color=28201B&title_color=E9A15B&text_color=E8D5BD"/>
 
 </div>
-
-</div>
-
----
-
-<div align="center">
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=ahmedez10&show_icons=true&hide_border=true&bg_color=28201B&title_color=E9A15B&text_color=E8D5BD&icon_color=C77D45)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ahmedez10&layout=compact&hide_border=true&bg_color=28201B&title_color=E9A15B&text_color=E8D5BD)
-
-</div>
-
 
 
 <div align="center">
