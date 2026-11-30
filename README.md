@@ -1,72 +1,83 @@
 
+
 <div align="center">
 
-<table>
+<table border="0" cellpadding="0" cellspacing="0" width="100%">
 <tr>
-<td width="45%" align="center" valign="middle">
+<td width="42%" valign="top" align="center">
 
-<img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="100%" alt="Lo-Fi Coding Animation"/>
+<img src="./assets/lofi-boy.png" width="100%" alt="Lo-Fi Pixel Art Boy"/>
 
 </td>
-<td width="55%" valign="middle">
 
-# Ahmed Ezzat
+<td width="58%" valign="top">
 
-`AI & Machine Learning Engineer`
+<h2>ahmed@github</h2>
 
-**[ SYSTEM STATUS: ONLINE ]**
+<code>AI & Machine Learning Engineer</code>
+
+<p><code>[ SYSTEM STATUS: ONLINE ]</code></p>
 
 ---
 
-### ABOUT ME
+### about
 
-- Name: Ahmed Ezzat
-- Role: AI / ML Engineer
-- Location: Egypt
-- Focus: Generative AI & LLMs
+**Name** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Ahmed Ezzat
 
-### TECH STACK
+**Role** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; AI / ML Engineer
 
-Python · C++ · SQL
+**Location** &nbsp; Egypt
 
-PyTorch · TensorFlow · NLP
+**Focus** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Generative AI & LLMs
 
-Git · Linux · VS Code
+**Bio** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Building intelligent systems
 
-### PROJECTS
+---
 
-- [IspeakMasri](https://github.com/ahmedez10/Arabic-Text-to-Speech-TTS-)
-- [Fraud Detection](https://github.com/ahmedez10/Fraud-Detection-Project)
+### tech stack
 
-### CURRENT MISSION
+**Languages** &nbsp; Python, C++, SQL
+
+**ML/DL** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; PyTorch, TensorFlow, NLP
+
+**Tools** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Git, Linux, VS Code
+
+---
+
+### projects
+
+**IspeakMasri** &nbsp; Egyptian Arabic TTS
+
+**Fraud Detection** &nbsp; Machine Learning
+
+**Diabetes ML** &nbsp; Healthcare Data Analysis
+
+---
+
+### current mission
 
 - Generative AI
 - Deep Learning
 - NLP & LLMs
 - Building intelligent systems
 
-`ahmed@github:~$` ▌
+---
+
+<code>ahmed@github:~$</code> ▌
 
 </td>
 </tr>
 </table>
-
-</div>
 
 ---
 
-<div align="center">
+### GITHUB STATISTICS
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=ahmedez10&show_icons=true&hide_border=true&bg_color=28201B&title_color=E9A15B&text_color=E8D5BD&icon_color=C77D45)
+<img src="https://github-readme-stats.vercel.app/api?username=ahmedez10&show_icons=true&hide_border=true&bg_color=28201B&title_color=E9A15B&text_color=E8D5BD&icon_color=C77D45" width="70%"/>
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ahmedez10&layout=compact&hide_border=true&bg_color=28201B&title_color=E9A15B&text_color=E8D5BD)
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ahmedez10&layout=compact&hide_border=true&bg_color=28201B&title_color=E9A15B&text_color=E8D5BD"/>
 
 </div>
-
-
-</td>
-</tr>
-</table>
 
 </div>
 
