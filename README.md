@@ -3,75 +3,66 @@
 
 <table>
 <tr>
-<td width="50%" align="center" valign="middle">
+<td width="45%" align="center" valign="middle">
 
-<img src="./assets/lofi-boy.gif" width="100%" alt="Retro Lo-Fi Pixel Art Boy"/>
+<img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="100%" alt="Lo-Fi Coding Animation"/>
 
 </td>
-<td width="50%" valign="middle">
+<td width="55%" valign="middle">
 
-<h2>ahmed@github</h2>
+# Ahmed Ezzat
 
-<code>AI & Machine Learning Engineer</code>
+`AI & Machine Learning Engineer`
 
----
-
-### about
-
-**Name** Ahmed Ezzat
-
-**Role** AI / ML Engineer
-
-**Location** Egypt
-
-**Focus** Generative AI, Deep Learning
-
-**Currently** Building intelligent systems
+**[ SYSTEM STATUS: ONLINE ]**
 
 ---
 
-### tech stack
+### ABOUT ME
 
-**Languages**
+- Name: Ahmed Ezzat
+- Role: AI / ML Engineer
+- Location: Egypt
+- Focus: Generative AI & LLMs
+
+### TECH STACK
 
 Python · C++ · SQL
 
-**AI / ML**
-
 PyTorch · TensorFlow · NLP
-
-**Tools**
 
 Git · Linux · VS Code
 
----
+### PROJECTS
 
-### projects
+- [IspeakMasri](https://github.com/ahmedez10/Arabic-Text-to-Speech-TTS-)
+- [Fraud Detection](https://github.com/ahmedez10/Fraud-Detection-Project)
 
-**IspeakMasri**
+### CURRENT MISSION
 
-Egyptian Arabic TTS with Chatterbox
+- Generative AI
+- Deep Learning
+- NLP & LLMs
+- Building intelligent systems
 
-**Fraud Detection**
+`ahmed@github:~$` ▌
 
-Machine Learning Classification
+</td>
+</tr>
+</table>
 
-**Diabetes ML**
-
-Healthcare Data Analysis
-
----
-
-### goals
-
-- Master Generative AI
-- Build LLM applications
-- Explore Deep Learning
-- Contribute to Open Source
+</div>
 
 ---
 
-<code>ahmed@github:~$</code> ▌
+<div align="center">
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=ahmedez10&show_icons=true&hide_border=true&bg_color=28201B&title_color=E9A15B&text_color=E8D5BD&icon_color=C77D45)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ahmedez10&layout=compact&hide_border=true&bg_color=28201B&title_color=E9A15B&text_color=E8D5BD)
+
+</div>
+
 
 </td>
 </tr>
